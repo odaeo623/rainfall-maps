@@ -6,5 +6,6 @@
     "kma_accrn_6m_20261215.png",
     "kma_rnrate_6m_20261215.png"
   ],
+  "ratios": "station_ratios_20261215.json",
   "source": "https://hydro.kma.go.kr/"
 }
