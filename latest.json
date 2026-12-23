@@ -1,11 +1,11 @@
 {
-  "date": "20261221",
+  "date": "20261222",
   "files": [
-    "kma_accrn_1m_20261221.png",
-    "kma_rnrate_1m_20261221.png",
-    "kma_accrn_6m_20261221.png",
-    "kma_rnrate_6m_20261221.png"
+    "kma_accrn_1m_20261222.png",
+    "kma_rnrate_1m_20261222.png",
+    "kma_accrn_6m_20261222.png",
+    "kma_rnrate_6m_20261222.png"
   ],
-  "ratios": "station_ratios_20261221.json",
+  "ratios": "station_ratios_20261222.json",
   "source": "https://hydro.kma.go.kr/"
 }
